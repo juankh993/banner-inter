@@ -1,0 +1,157 @@
+@use "sass:math";
+@import "reset";
+
+// set all elements to be box-sizing: border box to include any border, padding and content, but not margin.
+*,
+:before,
+:after {
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+// set up variables
+$width: 970px;
+$height: 250px;
+
+// 100% width and height elements that can be positioned easily absolutely
+.abs-pos {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	width: $width;
+	height: $height;
+	overflow: hidden;
+}
+
+$retinaWidth: (2 * $width);
+$retinaHeight: (2 * $height);
+
+.abs-pos-retina {
+	position: absolute;
+	width: $retinaWidth;
+	height: $retinaHeight;
+	overflow: hidden;
+	top: -(math.div($height, 2));
+	left: -(math.div($width, 2));
+	-webkit-transform: scale(0.5);
+	-moz-transform: scale(0.5);
+	-ms-transform: scale(0.5);
+	transform: scale(0.5);
+}
+
+.gpu {
+	backface-visibility: hidden; // this by itself will only effect the current element
+	transform: translateZ(0); // adding this will cause child elements also get GPU acceleration
+	transform: rotate(.1deg); // this will smooth jittery animation
+	will-change: transform; // optimizes animations by letting the browser know a transform is just about to be used, potentially increasing performance
+}
+
+#wrapper {
+	@extend .abs-pos;
+	position: relative;
+	visibility: hidden;
+
+	&.show {
+		visibility: visible;
+	}
+}
+
+#click_through {
+	@extend .abs-pos;
+	cursor: pointer;
+	border: 1px solid #000000;
+}
+
+#overlay {
+	@extend .abs-pos;
+	// background: url("../overlays/f1.png") no-repeat;	
+	visibility: visible;
+	opacity: 0.5;
+}
+
+#bkg {
+	@extend .abs-pos;
+	background: url("../img/bkg.jpg") no-repeat;
+}
+
+#bkg_txt_1,
+#bkg_txt_2,
+#bkg_txt_3,
+#bkg_txt_4,
+#bkg_txt_5,
+#bkg_txt_6,
+#bkg_txt_7 {
+	@extend .abs-pos-retina;
+	width: 2449px;
+	height: 114px;
+	background: url("../img/bkg_txt.png");
+	display: block;
+	overflow: hidden;
+}
+
+#bkg_txt_1 {	top: -47px;	left: -992px;			}
+#bkg_txt_2 {	top: -1px;	left: -780px;			}
+#bkg_txt_3 {	top: 45px;	left: -973px;			}
+#bkg_txt_4 {	top: 91px;	left: -781px;			}
+#bkg_txt_5 {	top: 137px;	left: -992px;			}
+#bkg_txt_6 {	top: 183px;	left: -780px;			}
+
+#white_txt_1 {
+	@extend .abs-pos-retina;
+	width: 846px;
+	height: 114px;
+	background: url("../img/white_txt_a.png");
+	display: block;
+	overflow: hidden;
+}
+
+#white_txt_1 {	top: 44.5px;	left: -149px;	}
+
+#woman {
+	@extend .abs-pos-retina;
+	background: url("../img/woman.png") no-repeat;
+}
+
+// #f2_box {
+// 	@extend .abs-pos-retina;
+// 	background: url("../img/f2_box.png") no-repeat;
+// }
+
+// #f3_box {
+// 	@extend .abs-pos-retina;
+// 	background: url("../img/f3_box.png") no-repeat;
+// }
+
+// #ef_box {
+// 	@extend .abs-pos-retina;
+// 	background: url("../img/ef_box.png") no-repeat;
+// }
+
+#ef_bkg {
+	@extend .abs-pos;
+	background-color: #72c1f2;
+}
+
+#cta_logo,
+#cta_over,
+#f2_txt,
+#ef_txt,
+#ef_logo,
+#ef_txt,
+#cta{
+	@extend .abs-pos-retina;
+}
+
+#cta_bkg {
+	position: absolute;
+	width: 205px;
+	height:250px;
+	right: 0px;
+	background-color: #104e8b;
+	display: block;
+}
+
+#cta_over {
+	display: none;
+}

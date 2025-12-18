@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>300x600</title>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+	<meta name="ad.size" content="width=300,height=600">
+	<link type="text/css" rel="stylesheet" media="screen, projection" href="css/styles.css" />
+	<!-- To use sprite sheet, place images in the sprites folder then -->
+	<!-- add sprite class to element prepending 'icon-' to id - see example below -->
+	<!-- ex. <div id="f1_copy1" class="icon-f1_copy1"></div> -->
+	<!-- Last step, uncomment link below. -->
+	<link type="text/css" rel="stylesheet" media="screen, projection" href="css/sprite.css" />
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:italic,bolditalic,300,400,600">
+</head>
+
+<body>
+
+	<div id="wrapper">
+
+		<div id="bkg"></div>
+		<div class="bkg_txt" id="bkg_txt_1"></div>
+		<div class="bkg_txt" id="bkg_txt_2"></div>
+		<div class="bkg_txt" id="bkg_txt_3"></div>
+		<div class="bkg_txt" id="bkg_txt_4"></div>
+		<div class="bkg_txt" id="bkg_txt_5"></div>
+		<div class="bkg_txt" id="bkg_txt_6"></div>
+		<div class="bkg_txt" id="bkg_txt_7"></div>
+
+		<div class="bkg_txt" id="bkg_txt_8"></div>
+		<div class="bkg_txt" id="bkg_txt_9"></div>
+		<div class="bkg_txt" id="bkg_txt_10"></div>
+		<div class="bkg_txt" id="bkg_txt_11"></div>
+		<div class="bkg_txt" id="bkg_txt_12"></div>
+		<div class="bkg_txt" id="bkg_txt_13"></div>
+		<div class="bkg_txt" id="bkg_txt_14"></div>
+		<div class="bkg_txt" id="bkg_txt_15"></div>
+		<div class="bkg_txt" id="bkg_txt_16"></div>
+		<div class="bkg_txt" id="bkg_txt_17"></div>
+		<div class="bkg_txt" id="bkg_txt_18"></div>
+
+		<div id="woman"></div>
+
+		<div id="f2_txt" class="f2_txt icon-f2_txt"></div>
+		<div id="ef_logo" class="ef_logo icon-ef_logo"></div>
+		<div id="ef_txt" class="ef_txt icon-ef_txt"></div>
+
+		<div id="white_txt"></div>
+
+		<div id="cta_bkg"></div>
+		<div id="cta_logo" class="cta_logo icon-cta_logo"></div>
+		<div id="cta" class="cta icon-cta"></div>
+		<div id="cta_over" class="cta_over icon-cta_over"></div>
+
+
+		<!-- any elements requiring user interactions should go below the click_through -->
+		<div id="click_through"></div>
+
+		<!-- <div id="overlay"></div> -->
+
+	</div>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.1/gsap.min.js"></script>
+	<!-- <script type="text/javascript" src="https://s0.2mdn.net/ads/studio/Enabler.js"></script> -->
+	<script type="text/javascript" src="js/index.js"></script>
+	<script type="text/javascript">
+		var clickTag = "https://www.healthcare.gov";
+		window.onload = function () {
+			initBanner();
+		};
+	</script>
+</body>
+
+</html>

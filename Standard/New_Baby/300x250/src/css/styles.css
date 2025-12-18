@@ -1,0 +1,201 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after {
+  content: "";
+  content: none;
+}
+
+q:before, q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+*,
+:before,
+:after {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.abs-pos, #ef_bkg, #bkg, #overlay, #click_through, #wrapper {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 300px;
+  height: 250px;
+  overflow: hidden;
+}
+
+.abs-pos-retina, #cta_logo,
+#cta_over,
+#f2_txt,
+#ef_txt,
+#ef_logo,
+#cta, #f1_woman, #white_txt_2, #white_txt_1, .bkg_txt {
+  position: absolute;
+  width: 600px;
+  height: 500px;
+  overflow: hidden;
+  top: -125px;
+  left: -150px;
+  -webkit-transform: scale(0.5);
+  -moz-transform: scale(0.5);
+  -ms-transform: scale(0.5);
+  transform: scale(0.5);
+}
+
+.gpu {
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  transform: rotate(0.1deg);
+  will-change: transform;
+}
+
+#wrapper {
+  position: relative;
+  visibility: hidden;
+}
+#wrapper.show {
+  visibility: visible;
+}
+
+#click_through {
+  cursor: pointer;
+  border: 1px solid #000000;
+}
+
+#overlay {
+  visibility: visible;
+  opacity: 0.5;
+}
+
+#bkg {
+  background: url("../img/bkg.jpg") no-repeat;
+}
+
+.bkg_txt {
+  width: 2444px;
+  height: 79px;
+  background: url("../img/bkg_txt.png");
+  display: block;
+  overflow: hidden;
+}
+
+#bkg_txt_1 {
+  top: -36px;
+  left: -865px;
+}
+
+#bkg_txt_2 {
+  top: -8px;
+  left: -734px;
+}
+
+#bkg_txt_3 {
+  top: 20px;
+  left: -859px;
+}
+
+#bkg_txt_4 {
+  top: 49px;
+  left: -711px;
+}
+
+#bkg_txt_5 {
+  top: 78px;
+  left: -603px;
+}
+
+#bkg_txt_6 {
+  top: 106px;
+  left: -734px;
+}
+
+#bkg_txt_7 {
+  top: 135px;
+  left: -603px;
+}
+
+#bkg_txt_8 {
+  top: 163px;
+  left: -703px;
+}
+
+#white_txt_1 {
+  width: 280px;
+  height: 72px;
+  background: url("../img/white_txt_a.png");
+  overflow: hidden;
+}
+
+#white_txt_2 {
+  width: 280px;
+  height: 72px;
+  background: url("../img/white_txt_b.png");
+  overflow: hidden;
+}
+
+#white_txt_1 {
+  top: 21px;
+  left: -57px;
+}
+
+#white_txt_2 {
+  top: 51px;
+  left: -45px;
+}
+
+#f1_woman {
+  background: url("../img/f1_woman.png") no-repeat;
+}
+
+#ef_bkg {
+  background-color: #72c1f2;
+}
+
+#cta_bkg {
+  position: absolute;
+  width: 300px;
+  height: 50px;
+  bottom: 0px;
+  background-color: #104e8b;
+  display: block;
+}
+
+#cta_over {
+  display: none;
+}

@@ -1,0 +1,130 @@
+#legal_link1 {
+  cursor: pointer;
+}
+
+#legal_btn {
+  position: absolute;
+  width: 80px;
+  height: 30px;
+  right: 1px;
+  top: 1px;
+  background: rgba(0, 0, 0, 0);
+  cursor: pointer;
+}
+
+/* Legal/ISI */
+#isi {
+  z-index: 2;
+  position: absolute;
+  visibility: hidden;
+  width: 280px;
+  height: 234px;
+  left: 10px;
+  top: 8px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+#isi_copy_container {
+  position: relative;
+  height: 234px;
+  overflow-y: scroll;
+  -webkit-overflow-scrolling: touch;
+  width: 200%;
+  left: 10px;
+  top: 0px;
+  will-change: transform;
+}
+
+#isi_copy {
+  font-family: "Oswald", Helvetica, Arial, sans-serif;
+  font-weight: 300;
+  line-height: 14px;
+  width: 240px;
+  -webkit-user-select: none;
+  /* Safari 3.1+ */
+  -moz-user-select: none;
+  /* Firefox 2+ */
+  -ms-user-select: none;
+  /* IE 10+ */
+  user-select: none;
+  /* Standard syntax */
+}
+
+#isi_copy p.plain {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 13px;
+  margin: 10px 0 10px 0;
+}
+
+#isi_copy p.bold {
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 13px;
+  margin: 10px 0 10px 0;
+}
+
+#isi_copy p.italic {
+  font-style: italic;
+}
+
+#isi_copy p.boxed {
+  font-size: 10px;
+  font-weight: 600;
+  text-align: center;
+  margin: 10px 0 10px 0;
+  padding: 6px 0px;
+  border: 1px solid black;
+}
+
+sup {
+  font-size: 0.5em;
+  vertical-align: 0.85em;
+}
+
+a {
+  color: inherit;
+}
+
+.scrollbar {
+  position: absolute;
+  width: 6px;
+  height: 199px;
+  top: 26px;
+  right: 9px;
+}
+
+#track {
+  height: 100%;
+  position: relative;
+  background-color: #d8d9da;
+  overflow-y: hidden;
+}
+
+#close_btn {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  right: 0;
+  top: 0;
+  background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAMAAAC6V+0/AAAAPFBMVEWBgoWGh4qqq6ysra6DhIeoqKuMjY99foJ/gIPe3+B5en34+Ph7fH/AwMLs7O15e352d3vn5+fY2Nn///+teMYwAAAAYElEQVR4Ab1NQwJDMRAd4xv3P2uNSfZtnEf483C/nzFFxZjW24mzFXSiUVeHTKzSVUeNTHGABl32o8PAYz956zDJg0caKhZ4y9t05Oqf5nvHSosVNAzvPzdp/PG84GfjCiybArgMzytlAAAAAElFTkSuQmCC");
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+}
+
+#thumb {
+  position: absolute;
+  height: 30px;
+  width: 6px;
+  left: 0;
+  top: 0;
+  cursor: pointer;
+  background-color: #939598;
+}
+
+.super {
+  font-size: 50%;
+  vertical-align: super;
+}

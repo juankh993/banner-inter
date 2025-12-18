@@ -1,0 +1,213 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after {
+  content: "";
+  content: none;
+}
+
+q:before, q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+*,
+:before,
+:after {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.abs-pos, #ef_bkg, #bkg, #overlay, #click_through, #wrapper {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 970px;
+  height: 250px;
+  overflow: hidden;
+}
+
+.abs-pos-retina, #cta_logo,
+#cta_over,
+#f2_txt,
+#ef_txt,
+#ef_logo,
+#cta, #man, #white_txt_1,
+#white_txt_2,
+#white_txt_3, .bkg_txt {
+  position: absolute;
+  width: 1940px;
+  height: 500px;
+  overflow: hidden;
+  top: -125px;
+  left: -485px;
+  -webkit-transform: scale(0.5);
+  -moz-transform: scale(0.5);
+  -ms-transform: scale(0.5);
+  transform: scale(0.5);
+}
+
+.gpu {
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  transform: rotate(0.1deg);
+  will-change: transform;
+}
+
+#wrapper {
+  position: relative;
+  visibility: hidden;
+}
+#wrapper.show {
+  visibility: visible;
+}
+
+#click_through {
+  cursor: pointer;
+  border: 1px solid #000000;
+}
+
+#overlay {
+  visibility: visible;
+  opacity: 0.5;
+}
+
+#bkg {
+  background: url("../img/bkg.jpg") no-repeat;
+}
+
+#bkg_txt_1 {
+  top: -54px;
+  left: -700px;
+  background: url("../img/bkg_text_b.png");
+}
+
+#bkg_txt_2 {
+  top: -17px;
+  left: -844px;
+  background: url("../img/bkg_text_c.png");
+}
+
+#bkg_txt_3 {
+  top: 21px;
+  left: -897px;
+  background: url("../img/bkg_text_a.png");
+}
+
+#bkg_txt_4 {
+  top: 58px;
+  left: -824px;
+  background: url("../img/bkg_text_b.png");
+}
+
+#bkg_txt_5 {
+  top: 95px;
+  left: -866px;
+  background: url("../img/bkg_text_c.png");
+}
+
+#bkg_txt_6 {
+  top: 133px;
+  left: -709px;
+  background: url("../img/bkg_text_a.png");
+}
+
+#bkg_txt_7 {
+  top: 171px;
+  left: -700px;
+  background: url("../img/bkg_text_b.png");
+}
+
+#bkg_txt_8 {
+  top: 207px;
+  left: -726px;
+  background: url("../img/bkg_text_c.png");
+}
+
+.bkg_txt {
+  width: 2456px;
+  height: 94px;
+  display: block;
+  overflow: hidden;
+}
+
+#white_txt_1,
+#white_txt_2,
+#white_txt_3 {
+  width: 629px;
+  height: 94px;
+  display: block;
+  overflow: hidden;
+}
+
+#white_txt_1 {
+  top: 21px;
+  left: -138.5px;
+  background: url("../img/white_txt_a.png");
+}
+
+#white_txt_2 {
+  top: 58px;
+  left: -76.5px;
+  background: url("../img/white_txt_b.png");
+}
+
+#white_txt_3 {
+  top: 95px;
+  left: 67px;
+  background: url("../img/white_txt_c.png");
+}
+
+#man {
+  background: url("../img/man.png") no-repeat;
+}
+
+#ef_bkg {
+  background-color: #72c1f2;
+}
+
+#cta_bkg {
+  position: absolute;
+  width: 205px;
+  height: 250px;
+  right: 0px;
+  background-color: #104e8b;
+  display: block;
+}
+
+#cta_over {
+  display: none;
+}

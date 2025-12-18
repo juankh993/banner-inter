@@ -1,0 +1,213 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after {
+  content: "";
+  content: none;
+}
+
+q:before, q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+*,
+:before,
+:after {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.abs-pos, #ef_bkg, #bkg, #overlay, #click_through, #wrapper {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 728px;
+  height: 90px;
+  overflow: hidden;
+}
+
+.abs-pos-retina, #cta_logo,
+#cta_over,
+#f2_txt,
+#ef_txt,
+#ef_logo,
+#cta, #bear_6, #bear_5, #bear_4, #bear_3, #bear_2, #bear_1, #bear_OG, #white_txt_2, #white_txt_1, #bkg_txt_1,
+#bkg_txt_2,
+#bkg_txt_3,
+#bkg_txt_4 {
+  position: absolute;
+  width: 1456px;
+  height: 180px;
+  overflow: hidden;
+  top: -45px;
+  left: -364px;
+  -webkit-transform: scale(0.5);
+  -moz-transform: scale(0.5);
+  -ms-transform: scale(0.5);
+  transform: scale(0.5);
+}
+
+.gpu {
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  transform: rotate(0.1deg);
+  will-change: transform;
+}
+
+#wrapper {
+  position: relative;
+  visibility: hidden;
+}
+#wrapper.show {
+  visibility: visible;
+}
+
+#click_through {
+  cursor: pointer;
+  border: 1px solid #000000;
+}
+
+#overlay {
+  visibility: visible;
+  opacity: 0.5;
+}
+
+#bkg {
+  background: url("../img/bkg.jpg") no-repeat;
+}
+
+#bkg_txt_1,
+#bkg_txt_2,
+#bkg_txt_3,
+#bkg_txt_4 {
+  width: 2444px;
+  height: 72px;
+  background: url("../img/bkg_txt.png");
+  display: block;
+  overflow: hidden;
+}
+
+#bkg_txt_1 {
+  top: -36px;
+  left: -677px;
+}
+
+#bkg_txt_2 {
+  top: -7px;
+  left: -812px;
+}
+
+#bkg_txt_3 {
+  top: 24px;
+  left: -653px;
+}
+
+#bkg_txt_4 {
+  top: 54px;
+  left: -816px;
+}
+
+#white_txt_1 {
+  width: 559px;
+  height: 72px;
+  background: url("../img/white_txt_a.png");
+  display: block;
+  overflow: hidden;
+}
+
+#white_txt_2 {
+  width: 559px;
+  height: 72px;
+  background: url("../img/white_txt_b.png");
+  display: block;
+  overflow: hidden;
+}
+
+#white_txt_1 {
+  top: -7px;
+  left: -62px;
+}
+
+#white_txt_2 {
+  top: 24px;
+  left: -50px;
+}
+
+#bear_OG {
+  background: url("../img/bear_OG.png") no-repeat;
+}
+
+#bear_1 {
+  background: url("../img/bear_1.png") no-repeat;
+}
+
+#bear_2 {
+  background: url("../img/bear_2.png") no-repeat;
+}
+
+#bear_3 {
+  background: url("../img/bear_3.png") no-repeat;
+}
+
+#bear_4 {
+  background: url("../img/bear_4.png") no-repeat;
+}
+
+#bear_5 {
+  background: url("../img/bear_5.png") no-repeat;
+}
+
+#bear_6 {
+  background: url("../img/bear_6.png") no-repeat;
+}
+
+#ef_bkg {
+  background-color: #72c1f2;
+}
+
+#cta_bkg {
+  position: absolute;
+  width: 178px;
+  height: 90px;
+  right: 0px;
+  background-color: #104e8b;
+  display: block;
+}
+
+#cta_over {
+  display: none;
+}
